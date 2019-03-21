@@ -10,7 +10,7 @@
 ### 4. Follows (03-31-2019, 2 days)
 * Logged in users can follow other users
 * The follows count is displayed
-### 5. Home Feed (04-02-20)19, 2 days
+### 5. Home Feed (04-02-2019, 2 days)
 * Logged in users can view all public pictures
 * Logged in users can comment on pictures
 * Logged in users can like pictures
