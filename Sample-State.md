@@ -12,8 +12,8 @@
                 followeeIds: [2, 3, 4, 5, 6, 7, 8, 9, 10, 11],
                 likedPictureIds: [1, 2, 3, 4],
                 authoredCommentIds: [1, 2, 3, 4, 5]
-             },
-         347: {
+          },
+          347: {
                 id: 347,
                 username: "LetsBeFrank",
                 name: "Robert Frank",
@@ -22,7 +22,7 @@
                 followeeIds: [56, 24, 5, 713, 12, 88, 127, 51],
                 likedPictureIds: [345, 7564, 134, 534],
                 authoredCommentIds: [6, 7, 8]
-             }
+          }
         },
         pictures: {
             1: {
