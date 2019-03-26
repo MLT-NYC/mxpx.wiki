@@ -20,8 +20,8 @@
 * `DELETE /api/pictures/:id` - remove a picture
 
 ### `follows`
-* `POST /api/users/:followee_id/follows` - follow by a user
-* `DELETE /api/users/:followee_id/follows` - unfollow by a user
+* `POST /api/users/:followee_id/follows` - follow a user
+* `DELETE /api/users/:followee_id/follows` - unfollow a user
 
 ### `comments`
 * `GET /api/pictures/:picture_id/comments` - returns a picture's comments
