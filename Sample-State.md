@@ -77,18 +77,6 @@
                 
             }
         },
-        likes: {
-            1: {
-                id: 1,
-                likerId: 23,
-                pictureId: 267
-            },
-            2: {
-                id: 2,
-                likerId: 9,
-                pictureId: 385
-            }
-        }
     },
     ui: {
         loading: true /false
