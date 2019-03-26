@@ -25,10 +25,9 @@
 
 ### `comments`
 * `GET /api/pictures/:picture_id/comments` - returns a picture's comments
-* `GET /api/pictures/:picture_id/comments/:id` - returns a comment from all of a picture's comments
 * `POST /api/pictures/:picture_id/comments` - creates a picture comment
-* `PATCH /api/pictures/:picture_id/comments/:id` - edit a picture comment
-* `DELETE /api/pictures/:picture_id/comments/:id` - remove a picture comment
+* `PATCH /api/comments/:id` - edit a picture comment
+* `DELETE /api/comments/:id` - remove a picture comment
 
 ### `likes`
 * `POST /api/pictures/:picture_id/likes` - like a picture
