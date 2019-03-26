@@ -25,6 +25,8 @@ The routes below will render the components between `NavBar` and `Footer`.
    * `PictureForm`
 * `/pictures/:pictureId`
    * `PictureShow`
+      * 'Comment Index'
+      * 'Comment Form'
 * `/pictures/:pictureId/edit`
    * `PictureForm`
 
