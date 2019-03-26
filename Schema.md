@@ -40,7 +40,7 @@
 
 * `follower_id` references `users`
 * `followee_id` references `users`
-* index on `[:follower_id, :followee_id]`
+* index on `[:follower_id, :followee_id], unique: true`
 
 ## `comments `
 
@@ -55,7 +55,6 @@
 
 * `author_id` references `users`
 * `picture_id` references `pictures`
-* index on `[:author_id, :picture_id]`
 
 ## ` likes `
 
@@ -69,4 +68,4 @@
 
 * `liker_id` references `users`
 * `picture_id` references `pictures`
-* index on `[:liker_id, :picture_id]`
+* index on `[:liker_id, :picture_id], unique: true`
