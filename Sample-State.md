@@ -70,7 +70,7 @@
         loading: true / false
     },
     errors: {
-        login: ["Incorrect username/password"],
+        session: ["Incorrect username/password"],
         pictureForm: ["Please fill all required fields"],
         commentForm: ["Please fill all required fields"]
     },
