@@ -2,8 +2,8 @@
 ``` JavaScript
 {
     entities: {
-        users: {    
-          1: {
+        users: {
+            1: {
                 id: 1,
                 username: "PXLPRFCT",
                 name: "Cindy Sherman",
@@ -12,8 +12,8 @@
                 followeeIds: [2, 3, 4, 5, 6, 7, 8, 9, 10, 11],
                 likedPictureIds: [1, 2, 3, 4],
                 authoredCommentIds: [1, 2, 3, 4, 5]
-          },
-          347: {
+            },
+            347: {
                 id: 347,
                 username: "LetsBeFrank",
                 name: "Robert Frank",
@@ -22,7 +22,7 @@
                 followeeIds: [56, 24, 5, 713, 12, 88, 127, 51],
                 likedPictureIds: [345, 7564, 134, 534],
                 authoredCommentIds: [6, 7, 8]
-          }
+            }
         },
         pictures: {
             1: {
@@ -32,6 +32,7 @@
                 title: "Homerun cheers",
                 description: "Crowd cheers as Mets win!",
                 likerIds: [2, 3, 4, 6],
+                numLikes: 4,
                 commentIds: [3, 56, 98, 100]
 
             },
@@ -42,22 +43,10 @@
                 title: "Worst game ever",
                 description: "Can't believe we lost to the Mets...",
                 likerIds: [10, 13, 15, 17],
-                commentIds: [101, 102, 103, 104]    
+                numLikes: 4,
+                commentIds: [101, 102, 103, 104]
 
-            },
-        },
-        follows: {
-            1: {
-                id: 1,
-                follower: 12,
-                followee: 38
-            },
-            2: {
-                id: 2,
-                follower: 2,
-                followee: 8
             }
-
         },
         comments: {
             1: {
@@ -72,12 +61,13 @@
                 authorId: 1,
                 pictureId: 9,
                 body: "I love cats!"
-                
+
             }
-        },
+        }
     },
+
     ui: {
-        loading: true /false
+        loading: true / false
     },
     errors: {
         login: ["Incorrect username/password"],
